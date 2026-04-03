@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+@theme {
+  /* Mineshaft */
+  --color-mineshaft-50: #fafafa;
+  --color-mineshaft-100: #f5f5f5;
+  --color-mineshaft-200: #e6e6e6;
+  --color-mineshaft-300: #d6d6d6;
+  --color-mineshaft-400: #a5a5a5;
+  --color-mineshaft-500: #767676;
+  --color-mineshaft-600: #575757;
+  --color-mineshaft-700: #434343;
+  --color-mineshaft-800: #2d2d2d;
+  --color-mineshaft-900: #1a1a1a;
+  --color-mineshaft-950: #0a0a0a;
+
+  /* Bright Sun */
+  --color-bright-sun-50: #fffbeb;
+  --color-bright-sun-100: #fff3c6;
+  --color-bright-sun-200: #ffe588;
+  --color-bright-sun-300: #ffd149;
+  --color-bright-sun-400: #ffbd20;
+  --color-bright-sun-500: #f99b07;
+  --color-bright-sun-600: #dd7302;
+  --color-bright-sun-700: #b74f06;
+  --color-bright-sun-800: #943d0c;
+  --color-bright-sun-900: #7a320d;
+  --color-bright-sun-950: #461802;
+}
