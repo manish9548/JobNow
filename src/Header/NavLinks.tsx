@@ -5,20 +5,29 @@ const NavLinks = () => {
     { name: "Find Jobs", url: "find-jobs" },
     { name: "Find Talent", url: "find-talent" },
     { name: "Upload Jobs", url: "upload-jobs" },
-    { name: "About Us", url: "about" }, // Spelling fix: 'Abiut' -> 'About'
-  ]
-  const location =useLocation();
-  
+    { name: "About Us", url: "about" },
+  ];
+
+  const location = useLocation();
+
   return (
-    <div className="flex gap-5">
-      {links.map((link, index) => (
-        <Link 
-          key={index} 
-          to={link.url} 
-          className="hover:text-blue-500 transition-colors"
+    <div className="flex gap-5 text-mineshaft-300 h-full items-center">
+      {links.map((link) => (
+        <div
+          key={link.url} // ✅ FIX 1: key yaha hona chahiye
+          className={`${
+            location.pathname.startsWith("/" + link.url) // ✅ FIX 2: better matching
+              ? "border-bright-sun-400 text-bright-sun-400"
+              : "border-transparent"
+          } border-t-[3px] h-full flex items-center`}
         >
-          {link.name}
-        </Link>
+          <Link
+            to={link.url}
+            className="hover:text-blue-500 transition-colors"
+          >
+            {link.name}
+          </Link>
+        </div>
       ))}
     </div>
   );
